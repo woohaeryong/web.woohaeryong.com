@@ -91,6 +91,17 @@
   .call .ico{background:var(--call)}
   .primary{border-color:#3b82f6}
   .divider{height:1px;background:var(--line);margin:8px 0}
+    /* SNS 4버튼 한 줄 */
+  .sns{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  a.sns-btn{
+    display:flex;flex-direction:column;align-items:center;gap:8px;
+    padding:14px 4px 12px;border-radius:16px;
+    background:var(--card);border:1px solid var(--line);color:var(--text);text-decoration:none;
+    font-size:12.5px;font-weight:600;
+    transition:transform .12s, background .12s;
+  }
+  a.sns-btn:hover,a.sns-btn:focus-visible{background:var(--card-hover);transform:translateY(-2px);outline:none}
+  a.sns-btn .ico{width:44px;height:44px;border-radius:14px}
   .namecard{margin-top:24px;text-align:center}
   .namecard h2{font-size:15px;margin-bottom:10px}
   .namecard img{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 6px 20px rgba(16,32,58,.18)}
@@ -171,30 +182,20 @@
     </a>
 
     <div class="divider"></div>
-
-    <a class="btn naver" href="https://blog.naver.com/woohaeryong2000" target="_blank" rel="noopener">
-      <div class="ico">N</div>
-      <div class="txt"><b>네이버 블로그</b><span>차량 정보와 상담 이야기</span></div>
-      <div class="arrow">›</div>
-    </a>
-
-    <a class="btn youtube" href="https://www.youtube.com/@WOOHAERYONG2000" target="_blank" rel="noopener">
-      <div class="ico">▶</div>
-      <div class="txt"><b>유튜브</b><span>영상으로 보는 차량 정보</span></div>
-      <div class="arrow">›</div>
-    </a>
-
-    <a class="btn insta" href="https://www.instagram.com/woohaeryong2000" target="_blank" rel="noopener">
-      <div class="ico">IG</div>
-      <div class="txt"><b>인스타그램</b><span>일상과 소식</span></div>
-      <div class="arrow">›</div>
-    </a>
-
-    <a class="btn threads" href="https://www.threads.net/@woohaeryong2000" target="_blank" rel="noopener">
-      <div class="ico">@</div>
-      <div class="txt"><b>스레드</b><span>짧은 이야기</span></div>
-      <div class="arrow">›</div>
-    </a>
+    <div class="sns">
+      <a class="sns-btn naver" href="https://blog.naver.com/woohaeryong2000" target="_blank" rel="noopener" aria-label="네이버 블로그">
+        <div class="ico">N</div><span>블로그</span>
+      </a>
+      <a class="sns-btn youtube" href="https://www.youtube.com/@WOOHAERYONG2000" target="_blank" rel="noopener" aria-label="유튜브">
+        <div class="ico">▶</div><span>유튜브</span>
+      </a>
+      <a class="sns-btn insta" href="https://www.instagram.com/woohaeryong2000" target="_blank" rel="noopener" aria-label="인스타그램">
+        <div class="ico">IG</div><span>인스타</span>
+      </a>
+      <a class="sns-btn threads" href="https://www.threads.net/@woohaeryong2000" target="_blank" rel="noopener" aria-label="스레드">
+        <div class="ico">@</div><span>스레드</span>
+      </a>
+    </div>
   </nav>
   <br>
 <div class="divider"></div>
